@@ -1,0 +1,12 @@
+{
+    "name": "siddhu naik",
+    "skills": [
+        "python",
+        "sql",
+        "Git"
+    ],
+    "profile": {
+        "city": "Hyderabad"
+    },
+    "role": "Software Developer"
+}

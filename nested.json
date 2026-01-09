@@ -1,0 +1,21 @@
+{
+    "company":"Tesla",
+    "employees":[
+        {
+            "name":"Elon",
+            "role":"CEO",
+            "contacts":{
+                "email":"elon@tesla.com",
+                "phone":"12345"
+            }
+        },
+        {
+            "name":"Tom",
+            "role":"Engineer",
+            "contacts":{
+                "email":"tom@tesla.com",
+                "phone":"123456"
+            }
+        }
+    ]
+}
